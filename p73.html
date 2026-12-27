@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>P-73 서울 상공 | 5001 games</title>
+<meta name="description" content="진짜 서울 지도 위에서 벌이는 전투기 공중전. 한강과 남산, 롯데월드타워 사이를 날며 싸웁니다. 설치 없이 바로 합니다.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="canonical" href="https://aaronkyung-a11y.github.io/5001games/p73.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="5001 games">
+<meta property="og:title" content="P-73 서울 상공 | 5001 games">
+<meta property="og:description" content="진짜 서울 지도 위에서 벌이는 전투기 공중전. 한강과 남산, 롯데월드타워 사이를 날며 싸웁니다. 설치 없이 바로 합니다.">
+<meta property="og:url" content="https://aaronkyung-a11y.github.io/5001games/p73.html">
+<meta property="og:image" content="https://aaronkyung-a11y.github.io/5001games/img/og-p73.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap&text=P-73%20%EC%84%9C%EC%9A%B8%EC%83%81%EA%B3%B5">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@900&display=swap&text=%EC%82%BC%EA%B5%AD%EC%A7%80%EC%B2%9C%ED%95%98%EB%8F%84%EA%B5%B0%ED%8C%8C%20">
+<style>
+:root{color-scheme:dark;--lime:#e7fb1d;--cut:clamp(22px,5vw,64px);--gut:max(22px,env(safe-area-inset-left))}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#000;color:#f6f3ec;font:16px/1.6 "Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+[hidden]{display:none!important}
+.hub header{display:flex;flex-direction:column;align-items:center;gap:14px;padding:30px 20px calc(var(--cut) + 18px);text-align:center}
+.hub header h1{margin:0}
+.hub header h1 img{width:min(250px,64vw);height:auto}
+.hub header p{margin:0;font-size:17px;font-weight:600}
+/* 게임마다의 빛깔 */
+.c-p73{--bg:#14263c;--ink:#f3f7fb;--btn:var(--lime);--btnk:#0b0b05}
+.c-chunhado{--bg:#f3eedf;--ink:#1b1a18;--btn:#1b1a18;--btnk:var(--lime)}
+.c-cheongunpa{--bg:#1d1110;--ink:#efe5d3;--btn:var(--lime);--btnk:#0b0b05}
+.c-aether{--bg:#12182b;--ink:#eef2fb;--btn:var(--lime);--btnk:#0b0b05}
+/* 띠마다 로고를 가르는 사선으로 잘라 이어 붙인다 */
+.card{position:relative;margin-top:calc(var(--cut) * -1);padding-bottom:calc(var(--cut) + 30px);background:var(--bg);color:var(--ink);clip-path:polygon(0 var(--cut),100% 0,100% 100%,0 100%);scroll-margin-top:-2px}
+.art{display:block;height:min(78vw,430px);background:var(--bg) var(--img) var(--pos,50% 50%)/cover no-repeat;-webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}
+.txt{position:relative;margin-top:-58px;padding:0 max(22px,env(safe-area-inset-right)) 0 var(--gut)}
+.tt{margin:0;font-weight:400;line-height:1.05}
+.tt img{width:min(270px,70vw);height:auto}
+.tt small{display:block;margin-top:8px;font-size:.46em;line-height:1.1}
+.c-p73 .tt{font:400 62px/1 "Black Han Sans","Apple SD Gothic Neo",sans-serif}
+.c-chunhado .tt,.c-cheongunpa .tt{font:900 44px/1.1 "Noto Serif KR","Nanum Myeongjo",serif}
+.genre{display:inline-block;margin:0 0 12px;padding:3px 16px 3px 14px;background:var(--btn);color:var(--btnk);font-size:14px;line-height:1.5;font-weight:800;clip-path:polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%)}
+.txt p{margin:12px 0 0;max-width:30em;font-size:17px;line-height:1.55}
+.txt p.genre{margin:0 0 12px;font-size:14px;line-height:1.5}
+.txt .fact{margin-top:6px;font-size:15px;opacity:.82}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.go a{flex:1 1 130px;max-width:340px;display:flex;align-items:center;justify-content:center;min-height:54px;padding:0 10px;white-space:nowrap;border-radius:6px;background:var(--btn);color:var(--btnk);font-size:18px;font-weight:800;text-decoration:none;transition:transform .12s}
+.go a.more{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.c-chunhado .go a.more{flex-basis:100%;max-width:690px}
+.go a:active{transform:scale(.98)}
+a:focus-visible,button:focus-visible,.strip:focus-visible{outline:3px solid var(--ink,#fff);outline-offset:3px}
+.c-p73.card .art{-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+.c-p73.card .txt{margin-top:-14px}
+.filter{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:4px}
+.filter button{min-height:44px;padding:0 16px;border:0;border-radius:6px;background:#24241c;color:#f6f3ec;font:inherit;font-weight:700}
+.filter button[aria-pressed=true]{background:var(--lime);color:#0b0b05}
+.hub footer{position:relative;margin-top:calc(var(--cut) * -1);padding:calc(var(--cut) + 34px) 22px max(40px,env(safe-area-inset-bottom));background:#000;clip-path:polygon(0 var(--cut),100% 0,100% 100%,0 100%);text-align:center}
+.hub footer p{margin:0 0 6px}
+.hub footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--lime);font-weight:700;text-underline-offset:4px}
+
+/* 자세히 보기 */
+.d{background:var(--bg);color:var(--ink);min-height:100vh;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+.back{position:sticky;top:0;z-index:5;background:var(--bg);padding:0 var(--gut)}
+.back a{display:inline-flex;align-items:center;gap:9px;min-height:50px;margin-left:-6px;padding:0 14px 0 2px;font-size:16px;font-weight:700;text-decoration:none}
+.back a::before{content:"";width:9px;height:9px;border:solid currentColor;border-width:0 0 2.5px 2.5px;transform:rotate(45deg);margin-left:4px}
+.hero{height:min(106vw,500px);background:var(--bg) var(--img) var(--pos,50% 50%)/cover no-repeat;-webkit-mask-image:linear-gradient(#000 66%,transparent);mask-image:linear-gradient(#000 66%,transparent)}
+.d .txt{margin-top:-104px}
+.d .txt p.lead{font-size:18px}
+.d h2{margin:0 0 14px;font-size:22px;line-height:1.3;font-weight:800}
+.d section{padding:38px max(22px,env(safe-area-inset-right)) 0 var(--gut)}
+.d section.flow{padding-left:0;padding-right:0}
+.d section.flow h2{padding:0 var(--gut)}
+.strip{display:flex;gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding:0 var(--gut);padding:0 var(--gut) 6px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{flex:none;margin:0;scroll-snap-align:start}
+.wide figure{width:min(84vw,520px)}
+.tall figure{width:min(66vw,300px)}
+.vids figure{width:min(58vw,250px)}
+.strip img,.strip video{width:100%;height:auto;border-radius:6px;background:#000}
+.strip figcaption{margin-top:8px;font-size:15px;line-height:1.45;opacity:.88}
+.vid{position:relative;display:block;border-radius:6px;overflow:hidden}
+.vid span{position:absolute;left:50%;top:56%;width:68px;height:68px;margin:-34px;border-radius:50%;background:var(--lime)}
+.vid span::after{content:"";position:absolute;left:27px;top:21px;border:solid transparent;border-width:13px 0 13px 20px;border-left-color:#0b0b05}
+.vids video{display:block;aspect-ratio:9/16}
+.feat{margin:0;display:grid;gap:18px}
+.feat dt{font-size:18px;font-weight:800;line-height:1.4}
+.feat dd{margin:3px 0 0;font-size:16px;line-height:1.6}
+.keys{margin:0;border-top:1px solid color-mix(in srgb,var(--ink) 26%,transparent)}
+.keys div{display:grid;grid-template-columns:minmax(0,7.4em) minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 26%,transparent);line-height:1.5}
+.keys dt{font-weight:800}
+.keys dd{margin:0}
+.d h3{margin:26px 0 8px;font-size:17px;line-height:1.4}
+details{margin-top:14px}
+summary{display:flex;align-items:center;min-height:48px;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:5px;list-style:none}
+summary::-webkit-details-marker{display:none}
+.notes{margin:0;padding:0 0 0 1.1em}
+.notes li{margin:0 0 8px;padding-left:2px}
+.credit{margin:16px 0 0;font-size:13px;line-height:1.6;opacity:.75;word-break:normal;overflow-wrap:anywhere}
+.others{display:grid;gap:10px}
+.others a{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center;gap:14px;min-height:78px;border-radius:6px;overflow:hidden;background:var(--bg);color:var(--ink);text-decoration:none;box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 30%,transparent)}
+.others i{align-self:stretch;background:var(--img) var(--pos)/cover no-repeat;clip-path:polygon(0 0,100% 0,calc(100% - 18px) 100%,0 100%)}
+.others b{display:block;font-size:17px;line-height:1.35}
+.others small{font-size:14px;opacity:.85}
+.play{position:fixed;z-index:6;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:10px;padding:12px max(22px,env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom)) var(--gut);background:var(--bg);border-top:1px solid color-mix(in srgb,var(--ink) 26%,transparent)}
+.play a{flex:1 1 0;max-width:420px;display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:6px;background:var(--btn);color:var(--btnk);font-size:18px;font-weight:800;text-decoration:none;white-space:nowrap}
+@media(min-width:760px){
+ .hub header{padding-top:44px}
+ .hub header h1 img{width:340px}
+ .card{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;padding-bottom:0}
+ .card:nth-of-type(even){grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
+ .card:nth-of-type(even) .art{order:2;-webkit-mask-image:linear-gradient(to left,#000 70%,transparent);mask-image:linear-gradient(to left,#000 70%,transparent)}
+ .card .art,.c-p73.card .art{height:clamp(400px,42vw,600px);-webkit-mask-image:linear-gradient(to right,#000 70%,transparent);mask-image:linear-gradient(to right,#000 70%,transparent)}
+ .card .txt,.c-p73.card .txt{margin:0;padding:var(--cut) clamp(24px,4vw,72px)}
+ .c-p73 .tt{font-size:clamp(64px,8vw,104px)}
+ .c-chunhado .tt,.c-cheongunpa .tt{font-size:clamp(44px,5vw,68px)}
+ .tt img{width:min(360px,100%)}
+ .d{--gut:max(32px,calc((100vw - 1040px)/2))}
+ .hero{height:min(56vw,620px)}
+ .d section{padding-top:52px;padding-right:var(--gut)}
+ .feat{grid-template-columns:1fr 1fr;gap:26px 48px}
+ .others{grid-template-columns:repeat(3,1fr)}
+ .keys,.notes{max-width:680px}
+}
+@media(prefers-reduced-motion:reduce){.go a{transition:none}}
+</style>
+</head>
+<body>
+<article class="d c-p73" id="p73">
+<nav class="back"><a href="./#g-p73">게임 모음</a></nav>
+<div class="hero" role="img" aria-label="노을 진 서울 위에서 적기를 떨어뜨리는 전투기" style="--img:url(img/p73-hero.webp);--pos:50% 78%"></div>
+<div class="txt"><p class="genre">비행 슈팅</p><h1 class="tt">P-73<small>서울 상공</small></h1><p class="lead">진짜 서울 지도 위에서 벌이는 전투기 공중전. 한강과 남산, 롯데월드타워 사이를 날며 싸웁니다.</p><p class="fact">혼자, 또는 친구와 네 명까지</p></div>
+<section class="flow"><h2>게임 화면</h2><div class="strip wide" tabindex="0" role="group" aria-label="게임 화면, 옆으로 넘겨 보기"><figure><img src="img/p73-namsan.webp" width="960" height="540" loading="lazy" alt="P-73 서울 상공 화면: 한낮의 남산"><figcaption>한낮의 남산</figcaption></figure><figure><img src="img/p73-gangnam.webp" width="960" height="540" loading="lazy" alt="P-73 서울 상공 화면: 비 내리는 밤의 강남"><figcaption>비 내리는 밤의 강남</figcaption></figure><figure><img src="img/p73-bridge.webp" width="960" height="540" loading="lazy" alt="P-73 서울 상공 화면: 한강 다리 밑"><figcaption>한강 다리 밑</figcaption></figure><figure><img src="img/p73-snow.webp" width="960" height="540" loading="lazy" alt="P-73 서울 상공 화면: 눈 덮인 북악"><figcaption>눈 덮인 북악</figcaption></figure><figure><img src="img/p73-takeoff.webp" width="960" height="540" loading="lazy" alt="P-73 서울 상공 화면: 서울공항 이륙"><figcaption>서울공항 이륙</figcaption></figure></div></section>
+<section class="flow"><h2>짧은 영상</h2><div class="strip vids" tabindex="0" role="group" aria-label="짧은 영상, 옆으로 넘겨 보기"><figure><a class="vid" href="video/p73-gate.mp4" aria-label="광화문을 통과할 수 있을까 영상 보기"><img src="img/p73-gate.webp" width="432" height="768" loading="lazy" alt=""><span></span></a><figcaption>광화문을 통과할 수 있을까<br>10초, 1.0MB</figcaption></figure><figure><a class="vid" href="video/p73-missile.mp4" aria-label="유도탄에 올라탄 눈으로 영상 보기"><img src="img/p73-missile.webp" width="432" height="768" loading="lazy" alt=""><span></span></a><figcaption>유도탄에 올라탄 눈으로<br>8초, 1.1MB</figcaption></figure><figure><a class="vid" href="video/p73-boss.mp4" aria-label="서울에 나타난 보스 영상 보기"><img src="img/p73-boss.webp" width="432" height="768" loading="lazy" alt=""><span></span></a><figcaption>서울에 나타난 보스<br>12초, 1.5MB</figcaption></figure></div></section>
+<section><h2>이런 게임입니다</h2><dl class="feat"><div><dt>서울 방어전</dt><dd>열한 구역을 이레 동안 지키는, 이어지는 전쟁입니다.</dd></div><div><dt>임무 일곱</dt><dd>새벽 한강, 한낮의 도심, 밤의 강남부터 서울공항 이륙과 착륙까지. 자유 비행도 있습니다.</dd></div><div><dt>싸울 상대</dt><dd>적 전투기와 에이스 넷, 폭격기, 옥상 대공포, 그리고 보스 셋.</dd></div><div><dt>기체 셋</dt><dd>F-15, KF-21, FA-50. 부품을 모아 강하게 만듭니다.</dd></div><div><dt>친구와 함께</dt><dd>링크나 다섯 글자 코드로 네 명까지 모여 겨루거나, 같은 편으로 출격합니다.</dd></div><div><dt>명장면 다시 보기</dt><dd>카메라 자리를 바꿔 가며 방금 싸움을 보고, 사진과 영상으로 저장합니다.</dd></div></dl></section>
+<section><h2>폰에서 하는 법</h2><dl class="keys"><div><dt>화면 왼쪽</dt><dd>누르고 기울이면 그쪽으로 납니다</dd></div><div><dt>기관포</dt><dd>조준하면 저절로 나갑니다</dd></div><div><dt>유도탄</dt><dd>유도탄을 쏩니다</dd></div><div><dt>섬광탄</dt><dd>날아오는 유도탄을 속입니다</dd></div><div><dt>가속 · 감속</dt><dd>빠르기를 바꿉니다</dd></div><div><dt>표적</dt><dd>짧게 누르면 바꾸고, 길게 누르면 바라봅니다</dd></div><div><dt>조종석</dt><dd>조종석에서 보는 시점으로 바꿉니다</dd></div></dl><details><summary>컴퓨터 자판으로 하는 법</summary><dl class="keys"><div><dt>마우스 또는 WASD</dt><dd>조종</dd></div><div><dt>스페이스</dt><dd>유도탄</dd></div><div><dt>F</dt><dd>섬광탄</dd></div><div><dt>Shift · X</dt><dd>가속 · 감속</dd></div><div><dt>E · C</dt><dd>표적 바꾸기 · 바라보기</dd></div><div><dt>Q</dt><dd>시점</dd></div></dl></details></section>
+<section><h2>하기 전에</h2><ul class="notes"><li>폰을 가로로 잡고 합니다.</li><li>처음 실행할 때 약 27MB를 받습니다. 그 뒤에는 인터넷이 없어도 되고, 친구와 할 때만 필요합니다.</li><li>명소의 겉모습과 적, 이야기는 지어낸 것입니다.</li></ul><p class="credit">지도 © OpenStreetMap contributors, Overture Maps. 건물 외곽 Shi 외 2023 (CC BY 4.0), 가공함. Contains modified Copernicus Sentinel data 2026. 음악 Kevin MacLeod (incompetech.com, CC BY 4.0).</p></section>
+<section><h2>다른 게임</h2><div class="others"><a class="c-chunhado" href="chunhado.html"><i style="--img:url(img/chunhado.webp);--pos:50% 22%"></i><span><b>삼국지 천하도</b><small>삼국지 전략</small></span></a><a class="c-cheongunpa" href="cheongunpa.html"><i style="--img:url(img/cheongunpa.webp);--pos:42% 14%"></i><span><b>천군파</b><small>삼국지 액션</small></span></a><a class="c-aether" href="aether.html"><i style="--img:url(img/aether.webp);--pos:46% 26%"></i><span><b>AETHER RIFT 에테르 리프트</b><small>메카 액션</small></span></a></div></section>
+<div class="play"><a href="https://aaronkyung-a11y.github.io/p73-seoul/?from=hub" aria-label="P-73 서울 상공 바로 하기">바로 하기</a></div>
+</article>
+<script>
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.vid');if(!a)return;ev.preventDefault();
+ document.querySelectorAll('video').forEach(function(v){v.pause()});
+ var v=document.createElement('video');v.src=a.getAttribute('href');v.controls=true;v.playsInline=true;v.setAttribute('playsinline','');v.poster=a.querySelector('img').src;v.setAttribute('aria-label',a.getAttribute('aria-label'));a.replaceWith(v);v.focus();var p=v.play();if(p)p.catch(function(){})});
+</script>
+</body>
+</html>
