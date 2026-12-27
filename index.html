@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>5001 games 게임 모음</title>
+<meta name="description" content="설치 없이 바로 하는 무료 게임. P-73 서울 상공, 삼국지 천하도, 천군파, AETHER RIFT.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://aaronkyung-a11y.github.io/5001games/">
+<link rel="icon" type="image/png" href="img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="5001 games 게임 모음">
+<meta property="og:description" content="설치 없이 바로 하는 무료 게임. P-73 서울 상공, 삼국지 천하도, 천군파, AETHER RIFT.">
+<meta property="og:url" content="https://aaronkyung-a11y.github.io/5001games/">
+<meta property="og:image" content="https://aaronkyung-a11y.github.io/5001games/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap&text=P-73%20%EC%84%9C%EC%9A%B8%EC%83%81%EA%B3%B5">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@900&display=swap&text=%EC%82%BC%EA%B5%AD%EC%A7%80%EC%B2%9C%ED%95%98%EB%8F%84%EA%B5%B0%ED%8C%8C%20">
+<style>
+:root{color-scheme:dark;--lime:#e7fb1d;--cut:clamp(22px,5vw,64px)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#000;color:#f6f3ec;font:16px/1.6 "Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+header{display:flex;flex-direction:column;align-items:center;gap:14px;padding:30px 20px calc(var(--cut) + 18px);text-align:center}
+header h1{margin:0}
+header h1 img{width:min(250px,64vw);height:auto}
+header p{margin:0;font-size:17px;font-weight:600}
+/* 띠마다 로고를 가르는 사선으로 잘라 이어 붙인다 */
+section{position:relative;margin-top:calc(var(--cut) * -1);padding-bottom:calc(var(--cut) + 30px);background:var(--bg);color:var(--ink);clip-path:polygon(0 var(--cut),100% 0,100% 100%,0 100%)}
+.art{height:min(78vw,430px);background:var(--bg) var(--img) var(--pos,50% 50%)/cover no-repeat;-webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}
+.txt{position:relative;margin-top:-58px;padding:0 max(22px,env(safe-area-inset-right)) 0 max(22px,env(safe-area-inset-left))}
+h2{margin:0;font-weight:400;line-height:1.05}
+h2 img{width:min(270px,70vw);height:auto}
+h2 small{display:block;margin-top:8px;font-size:.46em;line-height:1.1}
+.txt p{margin:12px 0 0;max-width:30em;font-size:17px;line-height:1.55}
+.txt .fact{margin-top:6px;font-size:15px;opacity:.82}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.go a{flex:1 1 150px;max-width:340px;display:flex;align-items:center;justify-content:center;min-height:54px;padding:0 12px;white-space:nowrap;border-radius:6px;background:var(--lime);color:#0b0b05;font-size:18px;font-weight:800;text-decoration:none;transition:transform .12s}
+.go a:active{transform:scale(.98)}
+a:focus-visible{outline:3px solid var(--ink,#fff);outline-offset:3px}
+#p73{--bg:#14263c;--ink:#f3f7fb;--img:url(img/p73.webp);--pos:40% 60%}
+@media(max-width:759px){#p73 .art{-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}#p73 .txt{margin-top:-14px}}
+#p73 h2{font:400 62px/1 "Black Han Sans","Apple SD Gothic Neo",sans-serif}
+#chunhado{--bg:#f3eedf;--ink:#1b1a18;--img:url(img/chunhado.webp);--pos:50% 22%}
+#chunhado h2,#cheongunpa h2{font:900 44px/1.1 "Noto Serif KR","Nanum Myeongjo",serif}
+#chunhado .go a{background:#1b1a18;color:var(--lime)}
+#cheongunpa{--bg:#1d1110;--ink:#efe5d3;--img:url(img/cheongunpa.webp);--pos:42% 14%}
+#aether{--bg:#12182b;--ink:#eef2fb;--img:url(img/aether.webp);--pos:46% 26%}
+footer{position:relative;margin-top:calc(var(--cut) * -1);padding:calc(var(--cut) + 34px) 22px max(40px,env(safe-area-inset-bottom));background:#000;clip-path:polygon(0 var(--cut),100% 0,100% 100%,0 100%);text-align:center}
+footer p{margin:0 0 6px}
+footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--lime);font-weight:700;text-underline-offset:4px}
+@media(min-width:760px){
+ header{padding-top:44px}
+ header h1 img{width:340px}
+ section{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;padding-bottom:0}
+ section:nth-of-type(even){grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
+ section:nth-of-type(even) .art{order:2;-webkit-mask-image:linear-gradient(to left,#000 70%,transparent);mask-image:linear-gradient(to left,#000 70%,transparent)}
+ .art{height:clamp(400px,42vw,600px);-webkit-mask-image:linear-gradient(to right,#000 70%,transparent);mask-image:linear-gradient(to right,#000 70%,transparent)}
+ .txt{margin:0;padding:var(--cut) clamp(24px,4vw,72px)}
+ #p73 h2{font-size:clamp(64px,8vw,104px)}
+ #chunhado h2,#cheongunpa h2{font-size:clamp(44px,5vw,68px)}
+ h2 img{width:min(360px,100%)}
+}
+@media(prefers-reduced-motion:reduce){.go a{transition:none}}
+</style>
+</head>
+<body>
+<header>
+ <h1><img src="img/logo.webp" width="720" height="187" alt="5001 games"></h1>
+ <p>설치 없이 바로 하는 무료 게임</p>
+</header>
+<main>
+<section id="p73">
+ <div class="art" role="img" aria-label="남산 서울타워 옆을 나는 전투기"></div>
+ <div class="txt">
+  <h2>P-73<small>서울 상공</small></h2>
+  <p>진짜 서울 지도 위에서 벌이는 전투기 공중전. 한강과 남산, 롯데월드타워 사이를 날며 싸웁니다.</p>
+  <p class="fact">혼자, 또는 친구와 네 명까지</p>
+  <div class="go"><a href="https://aaronkyung-a11y.github.io/p73-seoul/?from=hub" aria-label="P-73 서울 상공 바로 하기">바로 하기</a></div>
+ </div>
+</section>
+<section id="chunhado">
+ <div class="art" role="img" aria-label="청룡언월도를 짚고 선 관우 수묵화"></div>
+ <div class="txt">
+  <h2>삼국지 천하도</h2>
+  <p>거점을 다스리고 군단을 움직여 천하를 통일하는 삼국지 전략 게임.</p>
+  <p class="fact">한국어와 일본어로 할 수 있습니다</p>
+  <div class="go"><a href="https://aaronkyung-a11y.github.io/chunhado/?lang=ko&amp;from=hub" aria-label="삼국지 천하도 한국어로 하기">한국어로 하기</a><a href="https://aaronkyung-a11y.github.io/chunhado/ja/?from=hub" lang="ja" aria-label="三国志 天下図を日本語で遊ぶ">日本語で遊ぶ</a></div>
+ </div>
+</section>
+<section id="cheongunpa">
+ <div class="art" role="img" aria-label="붉은 하늘 아래 병사들 앞에 선 관우"></div>
+ <div class="txt">
+  <h2>천군파</h2>
+  <p>삼국지 장수가 되어 홀로 대군을 가르는 3D 액션 게임.</p>
+  <p class="fact">혼자, 또는 둘이서 협동. 처음 받는 양이 많아 와이파이를 권합니다</p>
+  <div class="go"><a href="https://aaronkyung-a11y.github.io/cheongunpa/?from=hub" aria-label="천군파 바로 하기">바로 하기</a></div>
+ </div>
+</section>
+<section id="aether">
+ <div class="art" role="img" aria-label="은빛 날개 장갑을 두른 파일럿 리라"></div>
+ <div class="txt">
+  <h2><img src="img/aether-title.svg" width="503" height="193" alt="AETHER RIFT"></h2>
+  <p>에테르 리프트. 네 명의 파일럿 가운데 한 명을 골라 아홉 개 전장에서 싸우는 3D 메카 액션.</p>
+  <p class="fact">혼자, 또는 친구와 1대1</p>
+  <div class="go"><a href="https://aaronkyung-a11y.github.io/aether-rift/" aria-label="에테르 리프트 바로 하기">바로 하기</a></div>
+ </div>
+</section>
+</main>
+<footer>
+ <p>폰과 컴퓨터의 브라우저에서 모두 됩니다.</p>
+ <a href="https://www.instagram.com/5001_games_5001/">인스타그램 @5001_games_5001</a>
+</footer>
+</body>
+</html>
